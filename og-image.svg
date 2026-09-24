@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#170f16"/>
+  <circle cx="205" cy="315" r="290" fill="#cf17cf" fill-opacity="0.10"/>
+  <circle cx="205" cy="315" r="180" fill="#cf17cf" fill-opacity="0.14"/>
+
+  <!-- Shield icon (filled), scaled up from the site's icon-shield path, viewBox 24 -> scale 9.5 -->
+  <g transform="translate(205,315) scale(9.5) translate(-12,-12)">
+    <path d="M12 3l7 3v6c0 5-3.5 7.5-7 9-3.5-1.5-7-4-7-9V6l7-3z" fill="#cf17cf"/>
+  </g>
+
+  <text x="430" y="235" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="1.5" fill="#f471f4">LLM TOP 10 · 2026 EDITION</text>
+  <text x="428" y="330" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" fill="#f0e8ef">GenAI &amp; LLM</text>
+  <text x="428" y="415" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" fill="#f471f4">Visualised</text>
+  <text x="430" y="470" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#a88ba3">See what LLM application vulnerabilities actually look like.</text>
+</svg>
