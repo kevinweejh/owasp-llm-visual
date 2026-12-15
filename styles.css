@@ -201,6 +201,32 @@ html[data-disclosure-dismissed] .disclosure-banner { display: none; }
 }
 .theme-toggle:hover { border-color: var(--accent); }
 
+/* Muted back link in the header's existing top band, opposite the theme toggle. */
+.projects-back {
+  position: absolute;
+  top: 14px;
+  left: 16px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 8px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.2;
+  color: var(--text-muted);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.projects-back:hover { color: var(--accent-text); text-decoration: underline; }
+.projects-back:focus-visible {
+  color: var(--accent-text);
+  text-decoration: underline;
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
 .site-title { font-size: 36px; font-weight: 800; margin-bottom: 8px; }
 .title-accent { color: var(--accent-text); }
 
@@ -1097,6 +1123,7 @@ html[data-disclosure-dismissed] .disclosure-banner { display: none; }
 @media (max-width: 600px) {
   .site-title { font-size: 26px; }
   .theme-toggle { top: 12px; right: 12px; width: 34px; height: 34px; font-size: 15px; }
+  .projects-back { top: 7px; left: 12px; }
   .vuln-header { flex-direction: column; gap: 8px; }
   .vuln-rank-large { font-size: 36px; }
   .vuln-header-text h2 { font-size: 22px; }
@@ -1171,7 +1198,7 @@ html[data-disclosure-dismissed] .disclosure-banner { display: none; }
 
 /* --- GLOSSARY PRINT (browser "Print to PDF" gives a clean reference sheet) --- */
 @media print {
-  .disclosure-banner, .theme-toggle, .vuln-nav, .site-footer, .glossary-toolbar, .glossary-back, .skip-link {
+  .disclosure-banner, .theme-toggle, .projects-back, .vuln-nav, .site-footer, .glossary-toolbar, .glossary-back, .skip-link {
     display: none !important;
   }
   .glossary-entry.term-hidden { display: block !important; }
